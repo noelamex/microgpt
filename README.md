@@ -15,6 +15,10 @@ Where to find it:
 
 The following is my guide on stepping an interested reader through the code.
 
+## How to run
+- Via Python notebook OR
+- python microgpt.py
+
 ## Dataset
 
 The fuel of large language models is a stream of text data, optionally separated into a set of documents. In production-grade applications, each document would be an internet web page but for microgpt we use a simpler example of 32,000 names, one per line:
